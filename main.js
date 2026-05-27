@@ -63,7 +63,8 @@ while(true){
     } else if(userInput == 4){
         let numbers = input.question("Enter a comma seperated list of numbers: ");
         let numbers_array = numbers.split(", ").map(Number);
-        console.log(min_max(numbers_array));
+        values = min_max(numbers_array)
+        console.log("Max: " + values[1] + " Min: " + values[0]);
     } else if(userInput == 5){
         let min_range = input.question("Enter Minimum amount:");
         let max_range = input.question("Enter Max range: ");
